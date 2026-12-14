@@ -208,5 +208,5 @@ El sistema ZAPATOSCRAK permite organizar las operaciones de una tienda de calzad
 
 
 **Proyecto:** ZAPATOSCRAK 
-**Año:** 2026.
+**Año:** 2026
  
