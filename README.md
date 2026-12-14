@@ -14,7 +14,7 @@
 | Semestre | IV |
 | Curso | Análisis y Diseño de Sistemas |
 | Docente | Rene Choqquetinco Mamani |
-| Estudiante | Victor Jampier Aliaga Cabana |
+| Estudiante | Mario Rene Apaza Mamani |
 
 # 1. DESCRIPCIÓN DEL SISTEMA
 
