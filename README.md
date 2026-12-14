@@ -5,6 +5,16 @@
 **Proyecto académico – 2026**  
 
 ---
+**Proyecto académico**
+
+| | |
+|---|---|
+| Institución | Instituto de Educación Superior Tecnológico Público Santa Lucía |
+| Programa de estudios | Arquitectura de Plataformas y Servicios de Tecnologías de la Información |
+| Semestre | IV |
+| Curso | Análisis y Diseño de Sistemas |
+| Docente | Rene Choqquetinco Mamani |
+| Estudiante | Victor Jampier Aliaga Cabana |
 
 # 1. DESCRIPCIÓN DEL SISTEMA
 
