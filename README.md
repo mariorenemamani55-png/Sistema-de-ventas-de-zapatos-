@@ -4,9 +4,6 @@
 
 **Proyecto académico – 2026**  
 
----
-**Proyecto académico**
-
 | | |
 |---|---|
 | Institución | Instituto de Educación Superior Tecnológico Público Santa Lucía |
