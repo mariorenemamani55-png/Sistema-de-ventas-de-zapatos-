@@ -1,4 +1,3 @@
-
 # 👟 ZAPATOSCRAK
 ## Sistema de venta  de zapatos
 
@@ -207,7 +206,7 @@ Desarrollar un sistema web para mejorar la administración de una tienda de zapa
 
 El sistema ZAPATOSCRAK permite organizar las operaciones de una tienda de calzados mediante herramientas informáticas y una base de datos MySQL.
 
-#
+
 **Proyecto:** ZAPATOSCRAK 
 **Año:** 2026.
  
